@@ -1,5 +1,5 @@
 <ul>
-<li> <a> 🏠 Home </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki"> 🏠 Home </a> </li>
 <li> <a> 📝 Docs </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Mixby-Proposal-Report"> Proposal Report </a> </li>
