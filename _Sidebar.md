@@ -10,7 +10,7 @@
 <li> <a href=""> Recommendation Algorithm </a> </li>
 <li> <a href=""> UI Flow </a> </li>
 <li> <a href=""> Mixby User Flow </a> </li>
-<li> <a href=""> Flowchart </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/Flowchart"> Flowchart </a> </li>
 </ul>
 <li> <a> 🧾 Progress Report </a> </li>
 <ul>
