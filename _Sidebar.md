@@ -1,4 +1,5 @@
 <h1> 📝 Docs </h1>
+<h2> <a href="https://github.com/CAP-team05/Mixby/wiki/Mixby-Proposal-Report"> Proposal Report </a> </h2>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Mixby-Proposal-Report"> Proposal Report </a> </li>
 </ul>
