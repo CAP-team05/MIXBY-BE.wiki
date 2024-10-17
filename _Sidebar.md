@@ -7,7 +7,22 @@
 <li> <a> 🗓️ Plan </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Sugar-Content"> Sugar Content </a> </li>
+<li> <a href=""> Recommendation Algorithm </a> </li>
+<li> <a href=""> UI Flow </a> </li>
+<li> <a href=""> Mixby User Flow </a> </li>
+<li> <a href=""> Flowchart </a> </li>
 </ul>
+<li> <a> 🧾 Progress Report </a> </li>
+<ul>
+<li> <a href=""> 1st Progress </a> </li>
+<li> <a href=""> 2st Progress </a> </li>
+<li> <a href=""> 3st Progress </a> </li>
+<li> <a href=""> 4st Progress </a> </li>
+
+</ul>
+
+</ul>
+
 </ul>
 
 <li> <a> 🏃 Rule </a> </li>
