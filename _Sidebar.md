@@ -8,7 +8,7 @@
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Sugar-Content"> Sugar Content </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Recommendation-Algorithm"> Recommendation Algorithm </a> </li>
-<li> <a href=""> UI Flow </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/UI-Flow"> UI Flow </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Mixby-Flow"> Mixby User Flow </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Flowchart"> Flowchart </a> </li>
 </ul>
