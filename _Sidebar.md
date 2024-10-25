@@ -20,7 +20,7 @@
 <li> <a href=""> 4st Progress </a> </li>
 </ul>
 
-<li> <a> 👨‍🏫 mentoring </a> </li>
+<li> <a> 👨‍🏫 Mentoring </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/mentoring-10-7"> 10/7 </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/mentoring-10-14"> 10/14 </a> </li>
