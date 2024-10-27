@@ -11,6 +11,7 @@
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/UI-Flow"> UI Flow </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Mixby-Flow"> Mixby User Flow </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Flowchart"> Flowchart </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/challenge-list"> Challenge List </a> </li>
 </ul>
 <li> <a> 🧾 Progress Report </a> </li>
 <ul>
