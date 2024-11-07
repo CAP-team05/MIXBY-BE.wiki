@@ -34,6 +34,7 @@
 <li> <a> 🏃 Rule </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99"> Commit Rule </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/API-Address-Rules/a3c9ba2dafd1d45819ec9f33e2ffd220ef5a1c75"> API Rule </a> </li>
 </ul>
 
 </ul>
