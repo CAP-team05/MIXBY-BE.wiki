@@ -3,7 +3,6 @@
 <li> <a> 📝 Docs </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Mixby-Proposal-Report"> Proposal Report </a> </li>
-<li> <a href="https://github.com/CAP-team05/Mixby/wiki/Progress-Meeting-Schedule"> Progress Meeting Schedule </a> </li>
 <li> <a> 🗓️ Plan </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Sugar-Content"> Sugar Content </a> </li>
@@ -13,6 +12,7 @@
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Flowchart"> Flowchart </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/challenge-list"> Challenge List </a> </li>
 </ul>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/Progress-Meeting-Schedule"> Progress Meeting Schedule </a> </li>
 <li> <a> 🧾 Progress Report </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/1st-progress-meeting"> 1st Progress </a> </li>
