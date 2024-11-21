@@ -13,6 +13,7 @@
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/challenge-list"> Challenge List </a> </li>
 </ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/Progress-Meeting-Schedule"> Progress Meeting Schedule </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/Flutter-UI-Image"> Flutter UI Image </a> </li>
 <li> <a> 🧾 Progress Report </a> </li>
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/1st-progress-meeting"> 1st Progress </a> </li>
