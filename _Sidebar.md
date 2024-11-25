@@ -18,7 +18,7 @@
 <ul>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/1st-progress-meeting"> 1st Progress </a> </li>
 <li> <a href="https://github.com/CAP-team05/Mixby/wiki/2st-progress-meeting"> 2st Progress </a> </li>
-<li> <a href=""> 3st Progress </a> </li>
+<li> <a href="https://github.com/CAP-team05/Mixby/wiki/3rd-Progress-Meeting"> 3st Progress </a> </li>
 </ul>
 
 <li> <a> 👨‍🏫 Mentoring </a> </li>
